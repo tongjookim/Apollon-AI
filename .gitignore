@@ -1,0 +1,16 @@
+venv/
+snap/
+.bash_history
+.bashrc
+.boto
+.cache/
+.config/
+.gemini/
+.motd_shown
+.npm/
+.profile
+.viminfo
+.keras/
+*.h5
+*.pth
+korean_model_v1/
